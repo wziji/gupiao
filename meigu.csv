@@ -1,0 +1,735 @@
+序号,公司名称,股票代码
+1,Apple Inc.,AAPL
+2,Microsoft Corp.,MSFT
+3,Alphabet Inc. (Class A),GOOGL
+4,Alphabet Inc. (Class C),GOOG
+5,Amazon.com Inc.,AMZN
+6,NVIDIA Corporation,NVDA
+7,Meta Platforms Inc.,META
+8,Tesla Inc.,TSLA
+9,Taiwan Semiconductor Manufacturing Co. (ADR),TSM
+10,Salesforce Inc.,CRM
+11,Oracle Corp.,ORCL
+12,Cisco Systems Inc.,CSCO
+13,Adobe Inc.,ADBE
+14,Broadcom Inc.,AVGO
+15,Intuit Inc.,INTU
+16,Texas Instruments Inc.,TXN
+17,QUALCOMM Inc.,QCOM
+18,Advanced Micro Devices Inc.,AMD
+19,International Business Machines Corp.,IBM
+20,SAP SE (ADR),SAP
+21,Netflix Inc.,NFLX
+22,Uber Technologies,UBER
+23,Lyft Inc.,LYFT
+24,PayPal Holdings,PYPL
+25,Block Inc.,SQ
+26,Shopify Inc.,SHOP
+27,Twilio Inc.,TWLO
+28,ServiceNow Inc.,NOW
+29,Slack Technologies (NYSE: WORK),WORK
+30,DocuSign Inc.,DOCU
+31,Zoom Video Communications,ZM
+32,Datadog Inc.,DDOG
+33,Okta Inc.,OKTA
+34,Zscaler Inc.,ZS
+35,Snowflake Inc.,SNOW
+36,CrowdStrike Holdings,CRWD
+37,Elastic N.V.,ESTC
+38,Fortinet Inc.,FTNT
+39,Palo Alto Networks,PANW
+40,Cloudflare Inc.,NET
+41,Intel Corp.,INTC
+42,Micron Technology,MU
+43,Lam Research,LRCX
+44,KLA Corp.,KLA
+45,Applied Materials,AMAT
+46,Marvell Technology,MRVL
+47,Analog Devices,ADI
+48,Microchip Technology,MCHP
+49,Monolithic Power Systems,MPWR
+50,Arista Networks,ANET
+51,Western Digital,WDC
+52,Seagate Technology,STX
+53,NetApp Inc.,NTAP
+54,Super Micro Computer,SMCI
+55,HP Inc.,HPQ
+56,CDW Corp.,CDW
+57,Corning Inc.,GLW
+58,TE Connectivity,TEL
+59,Hewlett Packard Enterprise,HPE
+60,DXC Technology,DXC
+61,Motorola Solutions,MSI
+62,Ciena Corp.,CIEN
+63,Viavi Solutions,VIAVI
+64,Netgear Inc.,NTGR
+65,CommScope Holding,COMM
+66,Juniper Networks,JNPR
+67,Lumen Technologies,LUMN
+68,Arrow Electronics,ARW
+69,Tela Innovations,TELA
+70,MACOM Technology,MTSI
+71,Blackbaud Inc.,BLKB
+72,The Trade Desk,TTD
+73,AMC Networks (科技支撑业务),AMCX
+74,Rackspace Technology,RXT
+75,Cloudera Inc.,CLDR
+76,Veritone Inc.,VERI
+77,Ping Identity Holding,PING
+78,Digital Turbine,APPS
+79,Spotify Technology SA,SPOT
+80,Roblox Corp.,RBLX
+81,Etsy Inc.,ETSY
+82,Pinterest Inc.,PINS
+83,Snap Inc.,SNAP
+84,Take-Two Interactive,TTWO
+85,Electronic Arts,EA
+86,Activision Blizzard,ATVI
+87,Roku Inc.,ROKU
+88,Canada Goose Holdings,GOOS
+89,Tata Motors (科技业务),TTM
+90,Sonos Inc.,SONO
+91,Pure Storage,PSTG
+92,CEVA Inc.,CEVA
+93,ZoomInfo Technologies,ZM
+94,CRISPR Therapeutics,CRSP
+95,CleanSpark Inc. (能源+科技),CLSK
+96,Alteryx Inc.,AYX
+97,MongoDB Inc.,MDB
+98,Palantir Technologies,PLTR
+99,Upstart Holdings,UPST
+100,C3.ai Inc.,AI
+1,NVIDIA Corporation,NVDA
+2,Apple Inc.,AAPL
+3,Microsoft Corporation,MSFT
+4,Alphabet Inc. Class A,GOOGL
+5,Alphabet Inc. Class C,GOOG
+6,Amazon.com Inc.,AMZN
+7,Meta Platforms Inc.,META
+8,Tesla Inc. (边缘科技/AI+硬件),TSLA
+9,Adobe Inc.,ADBE
+10,Salesforce Inc.,CRM
+AVGO,Broadcom Inc.,AVGO
+AMD,Advanced Micro Devices,AMD
+TSM,Taiwan Semiconductor Mfg Co. Ltd. (ADR),TSM
+TXN,Texas Instruments,TXN
+INTC,Intel Corporation,INTC
+QCOM,QUALCOMM Inc.,QCOM
+MU,Micron Technology,MU
+LRCX,Lam Research,LRCX
+AMAT,Applied Materials,AMAT
+KLAC,KLA Corp.,KLAC
+NXPI,NXP Semiconductors,NXPI
+MCHP,Microchip Technology,MCHP
+MPWR,Monolithic Power Systems,MPWR
+ASML,ASML Holding (荷兰，但科技硬件关键),ASML
+CSCO,Cisco Systems,CSCO
+DELL,Dell Technologies,DELL
+HPQ,HP Inc.,HPQ
+HPE,Hewlett Packard Enterprise,HPE
+WDC,Western Digital,WDC
+STX,Seagate Technology,STX
+NTAP,NetApp Inc.,NTAP
+ANET,Arista Networks,ANET
+SMCI,Super Micro Computer,SMCI
+CDW,CDW Corporation,CDW
+TEL,TE Connectivity,TEL
+APH,Amphenol Corporation,APH
+GLW,Corning Inc.,GLW
+JNPR,Juniper Networks,JNPR
+CIEN,Ciena Corporation,CIEN
+VIAVI,Viavi Solutions,VIAVI
+NTGR,Netgear Inc.,NTGR
+COMM,CommScope Holding,COMM
+MSI,Motorola Solutions,MSI
+ETSY,Etsy Inc. (部分技术/网络),ETSY
+PINS,Pinterest Inc. (互联网生态),PINS
+SNAP,Snap Inc. (社交/设备依赖),SNAP
+ORCL,Oracle Corp.,ORCL
+INTU,Intuit Inc.,INTU
+PYPL,PayPal Holdings,PYPL
+SQ,Block Inc.,SQ
+SHOP,Shopify Inc.,SHOP
+DDOG,Datadog Inc.,DDOG
+OKTA,Okta Inc.,OKTA
+SNOW,Snowflake Inc.,SNOW
+CRWD,CrowdStrike Holdings,CRWD
+WORK,Slack Technologies,WORK
+DOCU,DocuSign Inc.,DOCU
+FTNT,Fortinet Inc.,FTNT
+PANW,Palo Alto Networks,PANW
+NET,Cloudflare Inc.,NET
+PLTR,Palantir Technologies,PLTR
+ROKU,Roku Inc.,ROKU
+ZM,Zoom Video Communications,ZM
+UPST,Upstart Holdings,UPST
+AI,C3.ai Inc.,AI
+TTWO,Take-Two Interactive,TTWO
+EA,Electronic Arts,EA
+SPOT,Spotify Technology,SPOT
+ETSY,Etsy Inc.,ETSY
+PINS,Pinterest Inc.,PINS
+SNAP,Snap Inc.,SNAP
+1,Exxon Mobil Corp,XOM
+2,Chevron Corporation,CVX
+3,ConocoPhillips,COP
+4,Schlumberger Ltd,SLB
+5,Halliburton Co,HAL
+6,Occidental Petroleum,OXY
+7,EOG Resources,EOG
+8,Marathon Petroleum Corp,MPC
+9,Phillips 66,PSX
+10,Valero Energy Corp,VLO
+11,Pioneer Natural Resources,PXD
+12,Kinder Morgan Inc,KMI
+13,Baker Hughes Co,BKR
+14,Ovintiv Inc,OVV
+15,Hess Corp,HES
+16,NextEra Energy,NEE
+17,Duke Energy Corp,DUK
+18,Southern Co,SO
+19,Dominion Energy,D
+20,American Electric Power,AEP
+21,Exelon Corp,EXC
+22,Sempra Energy,SRE
+23,PG&E Corp,PCG
+24,Edison International,EIX
+25,NRG Energy,NRG
+26,PPL Corp,PPL
+27,Consolidated Edison,ED
+28,Xcel Energy,XEL
+29,FirstEnergy Corp,FE
+30,Pinnacle West Capital,PNW
+31,Enphase Energy,ENPH
+32,SolarEdge Technologies,SEDG
+33,Sunrun Inc,RUN
+34,First Solar Inc,FSLR
+35,NextEra Energy (也属于可再生),NEE
+36,NextDecade Corp,NDAI
+37,Bloom Energy Corp,BE
+38,Pattern Energy Group,PEGI
+39,SolarEdge Technologies,SEDG
+40,Brookfield Renewable Partners,BEP
+41,TerraForm Power Inc,TERP
+42,BHP Group Ltd,BHP
+43,Rio Tinto plc,RIO
+44,Vale S.A.,VALE
+45,Freeport-McMoRan Inc,FCX
+46,Newmont Corp,NEM
+47,Transocean Ltd (能源与资源),RIG
+48,Cleveland-Cliffs Inc,CLF
+49,Steel Dynamics Inc,STLD
+50,AK Steel Holding Corp (注意可能已退市),AKS
+51,Alcoa Corp,AA
+52,ArcelorMittal,MT
+53,Hecla Mining Co,HL
+54,Pan American Silver Corp,PAAS
+55,Kinross Gold Corp,KGC
+56,Southern Copper Corp,SCCO
+57,Barrick Gold Corp,GOLD
+58,Wheaton Precious Metals,WPM
+59,Schweitzer-Mauduit International,SWM
+60,CleanSpark Inc (能源/资源交叉),CLSK
+61,Halliburton Company,HAL
+62,Schlumberger Ltd,SLB
+63,Baker Hughes,BKR
+64,NOV Inc.,NOV
+65,TechnipFMC plc,FTI
+66,Patterson-UTI Energy,PTEN
+67,EnerSys,ENS
+68,Cameron International (部分能源服务),CAM
+69,Dole plc (资源类),DOLE
+70,Global Partners LP,GLBL
+71,Dow Inc,DOW
+72,LyondellBasell Industries,LYB
+73,PPG Industries,PPG
+74,Eastman Chemical Co,EMN
+75,CF Industries Holdings,CF
+76,Ecolab Inc,ECL
+77,Air Products & Chemicals,APD
+78,Linde plc,LIN
+79,Sherwin-Williams Co,SHW
+80,Albemarle Corp,ALB
+81,Extra Space Storage (能源仓储),EXR
+82,Lithium Americas Corp,LAC
+83,Plug Power Inc,PLUG
+84,Ballard Power Systems,BLDP
+85,FuelCell Energy,FCEL
+86,Genworth Financial (能源险金),GNW
+87,AES Corp,AES
+88,NRG Energy Inc,NRG
+89,Crescent Point Energy (加拿大能源，ADR),CPG
+90,Talos Energy Inc,TALO
+91,Petrobras (ADR),PBR
+92,Suncor Energy Inc (ADR),SU
+93,Imperial Oil Ltd (ADR),IMO
+94,Canadian Natural Resources Ltd (ADR),CNQ
+95,Enbridge Inc (能源管线),ENB
+96,TC Energy Corp,TRP
+97,EQT Corporation,EQT
+98,Cenovus Energy Inc,CVE
+99,Plains All American Pipeline,PAA
+100,Marathon Petroleum Corp,MPC
+1,Linde plc,LIN
+2,Air Products & Chemicals,APD
+3,Dow Inc.,DOW
+4,LyondellBasell Industries,LYB
+5,PPG Industries,PPG
+6,Eastman Chemical,EMN
+7,CF Industries Holdings,CF
+8,Ecolab Inc,ECL
+9,Albemarle Corp,ALB
+10,Sherwin-Williams,SHW
+11,Mosaic Company,MOS
+12,FMC Corporation,FMC
+13,International Flavors & Fragrances,IFF
+14,Huntsman Corporation,HUN
+15,PPG Industries (重复确认),PPG
+16,Nucor Corporation (跨材料/工业钢铁),NUE
+17,Colfax Corporation (多工业),CFX
+18,"Avantor, Inc.",AVNT
+19,Mexichem (now Orbia),MX
+20,ICL Group Ltd (via ADR),ICL
+21,Nucor Corporation (钢铁/基础材料),NUE
+22,U.S. Steel Corp,X
+23,Steel Dynamics,STLD
+24,Cleveland-Cliffs,CLF
+25,Parker-Hannifin Corp,PK
+26,Illinois Tool Works,ITW
+27,Parker Hannifin (同上 PK),PH
+28,Masco Corporation,MDT
+29,Armstrong World Industries,AWI
+30,Cemex S.A.B. de C.V. ADR,CFP
+31,Vulcan Materials,VMC
+32,Martin Marietta Materials,MLM
+33,Vulcan Materials (合并或同类),TXI
+34,RPM International,RPM
+35,Flour Corp (工程/建材设备),FBP
+36,Graphic Packaging Holding,GPK
+37,Sealed Air Corp,SEE
+38,Gibraltar Industries,ROCK
+39,Snap-on Inc (工业工具/材料支持),SNA
+40,IDEX Corporation,IEX
+41,Zimmer Biomet (医用材料组件),ZBH
+42,Masco Corp (建材/家居),MAS
+43,PPL Corporation (电力/材料关系),PPX
+44,Eaton Corporation (工程材料/电力机械),ETN
+45,Emerson Electric (工业材料/自动化),EMR
+1,Coca-Cola Co,KO
+2,PepsiCo Inc,PEP
+3,Monster Beverage,MNST
+4,General Mills Inc,GIS
+5,Kraft Heinz Co,KHC
+6,Campbell Soup Co,CPB
+7,Tyson Foods Inc,TSN
+8,Hormel Foods Corp,HRL
+9,Smucker (J.M.) Co,SJM
+10,Mondelez International,MDLZ
+11,Constellation Brands,STZ
+12,Brown-Forman Corp (B 份额),BF.B
+13,Molson Coors Beverage,TAP
+14,Coca-Cola Consolidated,COKE
+15,National Beverage Corp,FIZZ
+16,Boston Beer Co,SAM
+17,Dr Pepper Snapple Group (已被 KO 收购后停牌，历史保留),DPS
+18,Walmart Inc,WMT
+19,Costco Wholesale Corp,COST
+20,Target Corp,TGT
+21,Home Depot Inc (家庭消费类),HD
+22,Lowe's Cos Inc (建材消费相关),LOW
+23,Dollar General Corp,DG
+24,Dollar Tree Inc,DLTR
+25,CVS Health Corp (消费与医疗交叉),CVS
+26,Walgreens Boots Alliance,WBA
+27,McDonald's Corp,MCD
+28,Yum! Brands Inc,YUM
+29,Starbucks Corp,SBUX
+30,Nike Inc (服饰/品牌消费),NKE
+31,J M Smucker Co (食品消费),SJM
+32,Lululemon Athletica,LULU
+33,TJX Companies Inc,TJX
+34,Ross Stores Inc,ROST
+35,Best Buy Co Inc,BBY
+36,Hasbro Inc (玩具/消费娱乐),HAS
+37,Mattel Inc,MAT
+38,Procter & Gamble Co,PG
+39,Colgate-Palmolive Co,CL
+40,Estee Lauder Cos,EL
+41,Kimberly-Clark Corp,KMB
+42,Clorox Co,CLX
+43,Hershey Co (食品/消费),HSY
+44,Betty (相关消费股，可类比),BEI
+45,Church & Dwight Co,CHD
+46,Lowe's Cos Inc (建材/家庭消),LOW
+47,Best Buy Co Inc (电子消费),BBY
+48,Ross Stores Inc (折扣零售),ROST
+49,The TJX Companies Inc (服饰折扣),TJX
+50,Unilever plc (ADR),UL
+序号,公司名称,代码
+1,Johnson & Johnson,JNJ
+2,Pfizer Inc,PFE
+3,Merck & Co.,MRK
+4,AbbVie Inc,ABBV
+5,Bristol-Myers Squibb,BMY
+6,Eli Lilly & Co,LLY
+7,Amgen Inc,AMGN
+8,Gilead Sciences,GILD
+9,AstraZeneca plc (ADR),AZN
+10,Novartis AG (ADR),NVS
+序号,公司名称,代码
+11,Regeneron Pharmaceuticals,REGN
+12,Vertex Pharmaceuticals,VRTX
+13,Biogen Inc,BIIB
+14,Alexion Pharmaceuticals (now part of AstraZeneca),ALXN
+15,Illumina Inc,ILMN
+16,BeiGene Ltd (ADR),BGNE
+17,Exelixis Inc,EXEL
+18,ACADIA Pharmaceuticals,ACAD
+19,Intellia Therapeutics,NTLA
+20,CRISPR Therapeutics,CRSP
+序号,公司名称,代码
+21,Medtronic plc,MDT
+22,Boston Scientific,BSX
+23,Edwards Lifesciences,EW
+24,Cooper Companies,COO
+25,Zimmer Biomet,ZBH
+26,Stryker Corp,SJM
+27,Intuitive Surgical,ISRG
+28,Hologic Inc,HOLX
+29,Seagate （存储设备非医疗，但很多设备交叉组件涉及）,STX
+30,Abbott Laboratories,ABT
+序号,公司名称,代码
+31,UnitedHealth Group,UNH
+32,Anthem Inc,ANTM
+33,Cigna Group,CI
+34,HCA Healthcare,HCA
+35,Universal Health Services,UHS
+36,Centene Corp,CNC
+37,WellCare Health Plans (部分已并入),WCG
+38,LHC Group,LHCG
+39,Quest Diagnostics,DGX
+40,Laboratory Corp. of America,LH
+序号,公司名称,代码
+41,CVS Health Corp (含医疗服务/药房),CVS
+42,Walgreens Boots Alliance,WBA
+43,Elevance Health (原 Anthem),ELV
+44,Pentair plc (部分医疗用品材料业务),PNR
+45,United Community Banks (医疗金融类),UCBI
+46,Rocky Mountain Chocolate Factory (非医疗主线，仅行业范围扩展),RMCF
+47,Patterson-UTI Energy (行业边缘),PDCO
+48,Molina Healthcare,MOH
+49,"Oscar Health, Inc.",OSCR
+50,Tenet Healthcare (注：财务波动大),THC
+序号,公司名称,代码
+1,Caterpillar Inc,CAT
+2,Deere & Company,DE
+3,Forrester Construction,FTSW
+4,PACCAR Inc,PCAR
+5,CNH Industrial,CNH
+6,Kubota Corp (ADR),KUB
+7,Westinghouse Air Brake Technologies,WAB
+8,Ryobi Ltd (ADR),RYCEY
+9,Volvo AB (ADR),VOLVF
+10,Bull HNBR Intl (复合机械),BHLB
+序号,公司名称,代码
+11,Rockwell Automation,ROK
+12,Keysight Technologies,KEYS
+13,A. O. Smith Corp,AOS
+14,iShares US Technology ETF (行业覆盖),IYW
+15,Office Depot (工具/自动化),ODP
+16,Intuitive Surgical (高端自动化医疗设备),ISRG
+17,Eaton Corporation,ETN
+18,Emerson Electric Co,EMR
+19,Illinois Tool Works,ITW
+20,Ryobi Ltd (ADR),RYCEY
+序号,公司名称,代码
+21,Pentair plc,PNR
+22,Trane Technologies,TT
+23,HEICO Corp,HEI
+24,Masco Corp,MAS
+25,Reifenhäuser （装备）,REPYY
+26,Fluor Corporation,FLR
+27,EMCOR Group,EME
+28,TransDigm Group,TDG
+29,Pinnacle West Capital,PNW
+30,AeroVironment Inc,AVAV
+序号,公司名称,代码
+31,TE Connectivity,TEL
+32,Corning Inc,GLW
+33,Flowserve Corp,FLS
+34,TT Electronics,TTMI
+35,AECOM (检测/工程),AEM
+36,Cameco Corporation (核能检测设备),CEE
+37,Hoganas AB (ADR),HOGS
+38,Kopin Corp,KOPN
+39,World Acceptance Corp (自动化信贷),WRLD
+40,Avnet Inc,AVT
+序号,公司名称,代码
+41,Applied Materials,AMAT
+42,Lam Research,LRCX
+43,Teradyne Inc,TER
+44,KLA Corp,KLAC
+45,Inovio Pharmaceuticals (自动化药物设备),INO
+46,Cohu Inc,COHU
+47,Monolithic Power Systems,MPWR
+48,Maxim Integrated,MXIM
+49,Microchip Technology,MCHP
+50,ON Semiconductor,ON
+序号,公司名称,代码
+51,United Technologies (工业系统),UTX
+52,General Electric,GE
+53,3M Company,MMM
+54,Honeywell Intl,HON
+55,Lockheed Martin (工业装备 + 军工),LMT
+56,Northrop Grumman (工业装备),NOC
+57,Raytheon Technologies,RTX
+58,Boeing Co,BA
+59,General Dynamics,GD
+60,L3Harris Tech,LHX
+序号,公司名称,代码
+61,SAP SE (ADR),SAP
+62,Oracle Corp,ORCL
+63,IBM Corp,IBM
+64,Microsoft Corp,MSFT
+65,Alphabet Inc.,GOOGL
+66,Adobe Inc. (自动化工具),ADBE
+67,Salesforce,CRM
+68,SAP (重复),SAP
+69,ServiceNow,NOW
+70,Snowflake,SNOW
+序号,公司名称,代码
+71,Nucor Corp (钢铁/工业材料),NUE
+72,Steel Dynamics,STLD
+73,Cleveland-Cliffs,CLF
+74,Parker-Hannifin,PK
+75,Eaton Corp,ETN
+76,Emerson Electric,EMR
+77,Flowserve,FBP
+78,PNC Financial (支持工业贷款),PNC
+79,Citizens Financial (金融/设备),CFG
+80,Wabtec (铁路装备),WAB
+序号,公司名称,代码
+81,Super Micro Computer,SMCI
+82,Robo Global Robotics & Automation Index ETF,ROBO
+83,Global X Robotics & Ai ETF,BOTZ
+84,Elastic N.V,ESTC
+85,Fortinet,FTNT
+86,Palo Alto,PANW
+87,Etsy,ETSY
+88,Pinterest,PINS
+89,Trade Desk,TTD
+90,Zebra Technologies,ZBRA
+序号,公司名称,代码
+1,Tesla Inc.（新能源汽车龙头）,TSLA
+2,NextEra Energy Inc.（全球最大新能源电力）,NEE
+3,Enphase Energy Inc.（太阳能微逆/储能）,ENPH
+4,SolarEdge Technologies Inc.（光伏逆变器龙头）,SEDG
+5,NIO Inc.（中国新能源车美股）,NIO
+6,Li Auto Inc.（理想汽车）,LI
+7,XPeng Inc.（小鹏汽车）,XPEV
+8,Rivian Automotive Inc.（电动车）,RIVN
+9,Workhorse Group Inc.（电动商用车）,WKHS
+10,Blink Charging Co.（充电桩）,BLNK
+序号,公司名称,代码
+11,Brookfield Renewable Partners,BEP
+12,TerraForm Power Inc.,TERP
+13,Pattern Energy Group Inc.,PEGI
+14,First Solar Inc.,FSLR
+15,Sunrun Inc.,RUN
+16,Bloom Energy Corp.,BE
+17,Ballard Power Systems（氢燃料电池）,BLDP
+18,Plug Power Inc.（氢能）,PLUG
+19,FuelCell Energy Inc.,FCEL
+20,AES Corp.（混合能源）,AES
+序号,公司名称,代码
+21,Canadian Solar Inc.（光伏组件）,CSIQ
+22,SunPower Corp.（光伏组件/住宅光伏）,SPWR
+23,JinkoSolar Holding Co.（光伏组件）,JKS
+24,ON Semiconductor（光伏/半导体）,ONTF
+25,Silicon Motion Technology（存储/光伏支援）,SIMO
+26,Tera Solaria（Solar Solaria ADR）,TERSY
+27,Allego（充电基础设施/能源）,ALLY
+28,Qualcomm Inc.（车用芯片/新能源供应）,QCOM
+29,Maxim Integrated（新能源元件）,MXIM
+30,Lemonade Inc.（能源保险类）,LMND
+序号,公司名称,代码
+31,General Motors Co.（电动车战略）,GM
+32,Ford Motor Co.（电动车）,F
+33,Honda Motor Co.（EV扩张）,HMC
+34,Toyota Motor Corp.（混动/EV体系）,TM
+35,BMW AG (ADR),BMWYY
+36,Volkswagen AG (ADR),VWAGY
+37,Ford（新能源推进）,FORD
+38,Mercedes-Benz Group AG (ADR),MBGAF
+39,Nike（消费者电动车+硬件）,NKE
+40,UPS Inc.（车队电动化）,UPS
+序号,公司名称,代码
+41,Albemarle Corp.（锂电池材料）,ALB
+42,Livent Corp.（锂盐原料）,LTHM
+43,Sony Group Corp.（车用电芯）,SONY
+44,Panasonic Corp.（电池核心）,PANL
+45,TDK Corp.（电感/电子元器件）,TDK
+46,Broadcom Inc.（车联网芯片）,AVGO
+47,Mexichem（电池材料）,MX
+48,CF Industries（化工材料）,CF
+49,International Flavors & Fragrances（电性能材料）,IFF
+50,Eastman Chemical Co.,EMN
+序号,公司名称,代码
+51,IonQ Inc.（量子/能源方向）,IONR
+52,Wolfspeed Inc.（碳化硅功率器件）,CREE
+53,Cirrus Logic Inc.（控制器）,CRUS
+54,Skyworks Solutions Inc.,SWKS
+55,Qorvo Inc.,QRVO
+56,Amphastar Pharmaceuticals (交叉业务),AMPH
+57,Maxwell Technologies（超级电容）,MXWL
+58,Cambium Networks (工业通信),CMBM
+59,On Holding AG（运动科技交叉）,ONON
+60,CleanSpark Inc.（能源软件/管理）,CLSK
+序号,公司名称,代码
+61,BHP Group Ltd.,BHP
+62,Rio Tinto plc,RIO
+63,Vale S.A.,VALE
+64,Freeport-McMoRan Inc.,FCX
+65,Newmont Corp.,NEM
+66,Southern Copper Corp.,SCCO
+67,Alcoa Corp.,AA
+68,Nucor Corp.,NUE
+69,Steel Dynamics Inc.,STLD
+70,Cleveland-Cliffs Inc.,CLF
+序号,公司名称,代码
+71,Tractor Supply Co.,TSCO
+72,Lululemon Athletica,LULU
+73,Etsy Inc.,ETSY
+74,Pinterest Inc.,PINS
+75,Roku Inc.,ROKU
+76,Snap Inc.,SNAP
+77,Energy Transfer LP (能源公司),ET
+78,Marathon Petroleum Corp.,MPC
+79,Suncor Energy Inc.,SU
+80,Enbridge Inc.,ENB
+序,公司名称,股票代码
+1,"Tesla, Inc.",TSLA
+2,General Motors Company,GM
+3,Ford Motor Company,F
+4,"Rivian Automotive, Inc.",RIVN
+5,Li Auto Inc.,LI
+6,XPeng Inc.,XPEV
+7,NIO Inc.,NIO
+8,"Lucid Group, Inc.",LCID
+9,Fisker Inc.,FSR
+10,Workhorse Group,WKHS
+序,公司名称,股票代码
+1,"O’Reilly Automotive, Inc.",ORLY
+2,"AutoZone, Inc.",AZO
+3,Magna International Inc.,MGA
+4,Genuine Parts Company,GPC
+5,Aptiv PLC,APTV
+6,Modine Manufacturing Company,MOD
+7,BorgWarner Inc.,BWA
+8,"Allison Transmission Holdings, Inc.",ALSN
+9,"Autoliv, Inc.",ALV
+10,LKQ Corporation,LKQ
+11,Mobileye Global Inc.,MBLY
+12,Lear Corporation,LEA
+13,Gentex Corporation,GNTX
+14,Atmus Filtration Technologies,ATMU
+15,QuantumScape Corporation,QS
+16,Garrett Motion Inc.,GTX
+17,"Dorman Products, Inc.",DORM
+18,Dana Incorporated,DAN
+19,"Advance Auto Parts, Inc.",AAP
+20,Phinia Inc.,PHIN
+21,Visteon Corporation,VC
+22,The Goodyear Tire & Rubber Company,GT
+23,Adient plc,ADNT
+24,HSAI Group Ltd.,HSAI
+25,"Meritor, Inc.",MTOR
+26,"Standard Motor Products, Inc.",SMP
+27,"Tetra Tech, Inc.*",TTEK (部分零部件服务)
+28,Lear Corporation,LEA (重复属于前部件类)
+29,American Axle & Manufacturing (若已IPO/ADR),AAM
+30,BorgWarner Inc.,BWA (整合列表重复)
+31,"Autoliv, Inc.",ALV (重复)
+32,Gentherm Inc.,THRM
+33,Endurance International Group (汽车相关产品),EIGI
+34,K&S Corporation,KSU
+35,Standard Motor Products,SMP (重复)
+36,SPEEDWAY Motorsports (汽车零部件相关收益),TRK
+37,Linamar Corporation,LNR
+38,Heico Corporation (部分零部件/航空陆用系统),HEI
+39,Hexcel Corporation (复合材料供应商),HXL
+40,"Tenneco, Inc.* (注：已私有，若 IPO 可能复归)",—
+序,公司名称,股票代码
+1,Union Pacific Corporation,UNP
+2,"Uber Technologies, Inc.",UBER
+3,"United Parcel Service, Inc.",UPS
+4,FedEx Corporation,FDX
+5,CSX Corporation,CSX
+6,Booking Holdings Inc.,BKNG
+7,Royal Caribbean Group,RCL
+8,"Marriott International, Inc.",MAR
+9,"Airbnb, Inc.",ABNB
+10,Hilton Worldwide Holdings Inc.,HLT
+11,"Delta Air Lines, Inc.",DAL
+12,"Expedia Group, Inc.",EXPE
+13,Norfolk Southern Corporation,NSC
+14,"Old Dominion Freight Line, Inc.",ODFL
+15,"J.B. Hunt Transport Services, Inc.",JBHT
+16,"C.H. Robinson Worldwide, Inc.",CHRW
+17,ZTO Express (Cayman) Inc.,ZTO
+18,"Saia, Inc.",SAIA
+19,Knight-Swift Transportation Holdings Inc.,KNX
+20,TFI International Inc.,TFI
+21,"Avis Budget Group, Inc.",CAR
+22,"Hertz Global Holdings, Inc.",HTZ
+23,Carnival Corporation & plc,CCL
+24,"Tripadvisor, Inc.",TRIP
+25,Norwegian Cruise Line Holdings Ltd.,NCLH
+26,"American Airlines Group, Inc.",AAL
+27,JetBlue Airways Corporation,JBLU
+28,"Spirit Airlines, Inc.",SAVE
+29,Allegiant Travel Company,ALGT
+30,"Sun Country Airlines Holdings, Inc.",SNCY
+31,Hyatt Hotels Corporation,H
+32,"Wyndham Hotels & Resorts, Inc.",WH
+33,trivago N.V. (美国可交易),TRVG
+34,"Lyft, Inc.",LYFT
+35,"Lineage Logistics Holdings, Inc.",LINE
+36,Trip.com Group Ltd. ADR,TCOM
+37,"Copa Holdings, S.A.",CPA
+38,InterGlobe Aviation Ltd ADR,INDIGO.NS
+39,Walt Disney Company,DIS
+40,VICI Properties Inc.,VICI
+41,"DoorDash, Inc.",DASH
+42,Grab Holdings Ltd.,GRAB
+43,"Waste Management, Inc.",WM
+44,"GXO Logistics, Inc.",GXO
+45,RXO Inc.,RXO
+46,Canadian Pacific Kansas City Ltd ADR,CP
+序,公司名称,股票代码
+1,Deere & Company,DE
+2,"Corteva, Inc.",CTVA
+3,Nutrien Ltd.,NTR
+4,Archer‑Daniels‑Midland Company,ADM
+5,Bunge Limited,BG
+6,"Tyson Foods, Inc.",TSN
+7,"Cal‑Maine Foods, Inc.",CALM
+8,AGCO Corporation,AGCO
+9,The Mosaic Company,MOS
+10,Darling Ingredients Inc.,DAR
+11,"Sprouts Farmers Market, Inc.",SFM
+12,"CF Industries Holdings, Inc.",CF
+13,Fresh Del Monte Produce Inc.,FDP
+14,"Vital Farms, Inc.",VITL
+15,Limoneira Co.,LMNR
+16,"The Andersons, Inc.",ANDE
+17,American Vanguard Corp.,AVD
+18,The Toro Company,TTC
+19,CNH Industrial N.V.,CNHI
+20,Tejon Ranch Co.,TRC
+,,SE
+,,COST
+,,ADBE
+,,NFLX
+,,AMZN
+,,QQQ
